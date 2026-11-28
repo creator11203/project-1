@@ -12,6 +12,10 @@
 "rule": "누락의심|규칙"
 },
 {
+"title": "고물가에도 美블랙프라이데이 소비 호조…온라인 쇼핑 역대 최대",
+"rule": "n24_foreign_lead"
+},
+{
 "title": "증안펀드 20조원까지 커지나…5대 금융 최대 2조씩 검토",
 "rule": "n26_review_plan"
 },
@@ -928,20 +932,20 @@
 "rule": "nonevent3"
 },
 {
-"title": "“노력은 부질없고 앞날은 막막”… 번지는 ‘AI 블루’",
-"rule": "n25_quote_only"
-},
-{
-"title": "AI가 하는 다이어트 조언 효과적일까",
-"rule": "soft2"
-},
-{
 "title": "남들이 다 사 갈까 봐 급히 또 주문했다",
 "rule": "policymark"
 },
 {
 "title": "트레비 분수의 동전이 줄어든 이유",
 "rule": "n24_why_question"
+},
+{
+"title": "“노력은 부질없고 앞날은 막막”… 번지는 ‘AI 블루’",
+"rule": "n25_quote_only"
+},
+{
+"title": "AI가 하는 다이어트 조언 효과적일까",
+"rule": "soft2"
 },
 {
 "title": "우리 아이 비타민D 얼마나 먹여야 할까. 연령별 영양제 섭취 가이드 [육아똑똑똑]",
