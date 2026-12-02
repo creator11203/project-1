@@ -8,6 +8,14 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "기업 기밀 외부반출 없이 '클로드' 쓴다…AWS·앤트로픽 협력",
+"rule": "followup"
+},
+{
+"title": "청문회 질타 의식했나…젠슨황, GTC 깜짝등장해 국가안보 강조",
+"rule": "celeb"
+},
+{
 "title": "'엡스틴 파일' 추가공개법 美의회 통과…트럼프 서명만 남겨",
 "rule": "n24_foreign_lead"
 },
@@ -908,6 +916,10 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "“한국 여행, 외국인에게 아직 너무 불편해” 전용 앱 만들어버린 인도인",
+"rule": "n25_quote_only"
+},
+{
 "title": "\"돈 쓰기 싫은 구단주들이 문제야!\" 이정후 새 동료 작심 발언, 다저스 수호신이었는데…숙적 SF서 500SV 도전한다",
 "rule": "n25_quote_only"
 },
@@ -1008,12 +1020,12 @@
 "rule": "n25_quote_only"
 },
 {
-"title": "'마이큐♥' 김나영, 겨울 출근룩 '급' 태세 전환 \"유혹하고 싶으면..\"",
-"rule": "n25_quote_only"
-},
-{
 "title": "GTX-D·E·F 노선 만든다… 국가철도망에 103조 투입",
 "rule": "n25_discuss_plan"
+},
+{
+"title": "'마이큐♥' 김나영, 겨울 출근룩 '급' 태세 전환 \"유혹하고 싶으면..\"",
+"rule": "n25_quote_only"
 },
 {
 "title": "1주택자 종부세 공제, 내년부터 비거주 차등",
@@ -1032,16 +1044,16 @@
 "rule": "v2_stat"
 },
 {
+"title": "“우리 나이가 어때서” 졸업장 품은 어르신들",
+"rule": "n25_quote_only"
+},
+{
 "title": "전국 초중고 교문 보안관이 지킨다",
 "rule": "n25_discuss_plan"
 },
 {
 "title": "결국 합의 없이 추진되는 ’65세 정년연장'",
 "rule": "policymark"
-},
-{
-"title": "“우리 나이가 어때서” 졸업장 품은 어르신들",
-"rule": "n25_quote_only"
 },
 {
 "title": "[플라자] 서울사이버대학교와 강북구, ‘발레리나 강수진과 함께하는 강북구 어린이 발레 교실’ 협약 체결 외",
@@ -2776,6 +2788,14 @@
 "rule": "n25_discuss_plan"
 },
 {
+"title": "난이도 높은 중동 현장… 30년 노하우로 이겨낸다",
+"rule": "policymark"
+},
+{
+"title": "\"그 압구정 건물, 제 거예요\"...박정수 해명한 이유",
+"rule": "n25_quote_only"
+},
+{
 "title": "써코니, 웨스트사이드 건과 '그리드 재즈 9' 12월 5일 출시",
 "rule": "policymark"
 },
@@ -3013,14 +3033,6 @@
 },
 {
 "title": "[포토] 고서연, 바네사 제치고 미들슛",
-"rule": "celeb"
-},
-{
-"title": "리뷰 답글·부가세·홍보영상까지…르몽, 1인 매장용 AI 에이전트 출시",
-"rule": "n25_sec_tech"
-},
-{
-"title": "[포토] 이소희, 진안과 힘대결",
 "rule": "celeb"
 },
 {
@@ -4124,26 +4136,6 @@
 "rule": "n24_appeal"
 },
 {
-"title": "[사진] 김예진 치어리더, 멍충미 넘치네",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 김예진 치어리더, 꼼꼼하게 준비",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 김예진 치어리더, 신나게 신나게",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 김예진 치어리더, 시선이 모인다.",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 김예진 치어리더, 눈길 가는 머리핀",
-"rule": "n25_cheer_gravure"
-},
-{
 "title": "[사진] 김예진 치어리더, 신나는 리허설",
 "rule": "n25_cheer_gravure"
 },
@@ -4152,11 +4144,27 @@
 "rule": "n25_cheer_gravure"
 },
 {
-"title": "[사진] 김예진 치어리더, 리허설도 진지하게",
+"title": "[사진] 김예진 치어리더, 눈길 가는 머리핀",
 "rule": "n25_cheer_gravure"
 },
 {
-"title": "[사진] 김예진 치어리더, 시크한 표정으로",
+"title": "[사진] 김예진 치어리더, 꼼꼼하게 준비",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김예진 치어리더, 시선이 모인다.",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김예진 치어리더, 신나게 신나게",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김예진 치어리더, 멍충미 넘치네",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김예진 치어리더, 가슴 설레게 하는 공연",
 "rule": "n25_cheer_gravure"
 },
 {
@@ -4168,7 +4176,11 @@
 "rule": "n25_cheer_gravure"
 },
 {
-"title": "[사진] 김예진 치어리더, 가슴 설레게 하는 공연",
+"title": "[사진] 김예진 치어리더, 시크한 표정으로",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김예진 치어리더, 리허설도 진지하게",
 "rule": "n25_cheer_gravure"
 },
 {
