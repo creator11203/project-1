@@ -1116,15 +1116,15 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "軍 “北 원자력잠수함 외형은 건조 마무리”",
+"rule": "n25_quote_only"
+},
+{
 "title": "검찰 폐지 후 첫 선거사건 수사… 기소율 9%p 넘게 줄었다",
 "rule": "n26_rate_eval"
 },
 {
 "title": "학력·IQ·경력… 커지는 한준호 논란에 與도 “황당”",
-"rule": "n25_quote_only"
-},
-{
-"title": "軍 “北 원자력잠수함 외형은 건조 마무리”",
 "rule": "n25_quote_only"
 },
 {
@@ -1144,12 +1144,12 @@
 "rule": "n25_quote_only"
 },
 {
-"title": "“탈북 청소년? 우린 다 같은 친구” 웃음꽃 피어난 여명학교 운동장",
-"rule": "n25_quote_only"
-},
-{
 "title": "경찰·보훈병원도 지역 필수 의료 병원으로 활용",
 "rule": "n25_discuss_plan"
+},
+{
+"title": "“탈북 청소년? 우린 다 같은 친구” 웃음꽃 피어난 여명학교 운동장",
+"rule": "n25_quote_only"
 },
 {
 "title": "\"나랑 헤어져서 잘 사는 것\" 이서진, 사랑 노래에 전 여자친구 소환",
@@ -1160,12 +1160,12 @@
 "rule": "n25_quote_only"
 },
 {
-"title": "李대통령 “한국, 무역강국으로 우뚝… 기업 이익 지킬 것”",
-"rule": "n25_quote_only"
-},
-{
 "title": "밀리면 우주 왕따 된다, 불붙은 ‘스타워즈’",
 "rule": "v2_v4_franchise"
+},
+{
+"title": "李대통령 “한국, 무역강국으로 우뚝… 기업 이익 지킬 것”",
+"rule": "n25_quote_only"
 },
 {
 "title": "美의회, 2042년까지 중국차 수입·판매 금지 추진",
@@ -3736,15 +3736,11 @@
 "rule": "celeb"
 },
 {
-"title": "[사진]변우석 '블랙홀 미소'",
-"rule": "celeb"
-},
-{
 "title": "'JYP 방출' 효린, \"EXID 하니·시크릿 송지은·베스티 유지와 걸그룹 준비\" [핫피플]",
 "rule": "n25_quote_only"
 },
 {
-"title": "[사진]NCT 재현 '우월한 아우라'",
+"title": "[사진]변우석 '블랙홀 미소'",
 "rule": "celeb"
 },
 {
@@ -3756,7 +3752,7 @@
 "rule": "celeb"
 },
 {
-"title": "[사진]김태리 '투명한 미소로 하트 선물'",
+"title": "[사진]NCT 재현 '우월한 아우라'",
 "rule": "celeb"
 },
 {
@@ -3769,6 +3765,10 @@
 },
 {
 "title": "[사진]김태리 '댕댕미 하트'",
+"rule": "celeb"
+},
+{
+"title": "[사진]김태리 '투명한 미소로 하트 선물'",
 "rule": "celeb"
 },
 {
@@ -3804,10 +3804,6 @@
 "rule": "n25_quote_only"
 },
 {
-"title": "[사진] 김미지 치어리더, 신나게 응원해요",
-"rule": "n25_cheer_gravure"
-},
-{
 "title": "[사진] 신단비 치어리더, 모두 함께 즐겨요",
 "rule": "n25_cheer_gravure"
 },
@@ -3832,7 +3828,7 @@
 "rule": "n25_cheer_gravure"
 },
 {
-"title": "[사진] 김미지 치어리더, 완벽한 S라인",
+"title": "[사진] 김미지 치어리더, 신나게 응원해요",
 "rule": "n25_cheer_gravure"
 },
 {
@@ -3845,6 +3841,10 @@
 },
 {
 "title": "[사진] 김미지 치어리더, 긴 머리 휘날리며",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김미지 치어리더, 완벽한 S라인",
 "rule": "n25_cheer_gravure"
 },
 {
@@ -3876,14 +3876,6 @@
 "rule": "celeb"
 },
 {
-"title": "[사진]NCT 재현 '내 눈을 바라봐'",
-"rule": "celeb"
-},
-{
-"title": "[사진]김태리 '뷰티 태리'",
-"rule": "celeb"
-},
-{
 "title": "[사진]김태리 '명품 미소'",
 "rule": "celeb"
 },
@@ -3896,11 +3888,19 @@
 "rule": "celeb"
 },
 {
+"title": "[사진]NCT 재현 '내 눈을 바라봐'",
+"rule": "celeb"
+},
+{
+"title": "[사진]김태리 '뷰티 태리'",
+"rule": "celeb"
+},
+{
 "title": "[사진]변우석 '밤중에 심장 놀랄 비주얼'",
 "rule": "celeb"
 },
 {
-"title": "[사진]변우석 '맑은 잘생김'",
+"title": "[사진]NCT 재현 '어떤 의지가 느껴지는 눈빛, 잘생기겠다는 의지'",
 "rule": "celeb"
 },
 {
