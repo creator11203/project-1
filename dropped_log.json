@@ -4,6 +4,10 @@
 "rule": "누락의심|n25_discuss_plan"
 },
 {
+"title": "경제대국 브라질서 4명 중 1명은 빈곤층…하루 6천원 미만 생활",
+"rule": "n25_stat_ratio"
+},
+{
 "title": "美민주, 하원 의석 260석으로 늘어…1990년 이후 최다 의석",
 "rule": "n24_foreign_lead"
 },
@@ -233,10 +237,6 @@
 },
 {
 "title": "張 \"당게 사태 직후 게시판 셧다운 '韓대표 비서실 지시' 확인\"",
-"rule": "n25_quote_only"
-},
-{
-"title": "SOOP \"버추얼 콘텐츠로 성장 돌파구\"…자체 버추얼그룹 추진",
 "rule": "n25_quote_only"
 },
 {
@@ -1092,15 +1092,15 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "軍 “北 원자력잠수함 외형은 건조 마무리”",
+"rule": "n25_quote_only"
+},
+{
 "title": "검찰 폐지 후 첫 선거사건 수사… 기소율 9%p 넘게 줄었다",
 "rule": "n26_rate_eval"
 },
 {
 "title": "학력·IQ·경력… 커지는 한준호 논란에 與도 “황당”",
-"rule": "n25_quote_only"
-},
-{
-"title": "軍 “北 원자력잠수함 외형은 건조 마무리”",
 "rule": "n25_quote_only"
 },
 {
