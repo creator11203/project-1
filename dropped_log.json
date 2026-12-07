@@ -1008,16 +1008,16 @@
 "rule": "stat"
 },
 {
+"title": "[굿모닝 멤버십] 온라인 매출 20%가 AI 비서… 아마존은 왜 거부할까",
+"rule": "n24_ipo_biz"
+},
+{
 "title": "“이회창 야당 총수로 미흡… 현실 알지 못해”",
 "rule": "n25_quote_only"
 },
 {
 "title": "60년 동안 매년 19.7%… 워런 버핏의 수익률 마법",
 "rule": "followup"
-},
-{
-"title": "[굿모닝 멤버십] 온라인 매출 20%가 AI 비서… 아마존은 왜 거부할까",
-"rule": "n24_ipo_biz"
 },
 {
 "title": "“AI 비서 출입 금지”… 유통·여행·금융업계 빗장 걸어잠갔다",
@@ -2860,6 +2860,14 @@
 "rule": "n26_stance_demand"
 },
 {
+"title": "\"대출총량규제, 비합리적 제도… 실수요 막히는 일 없어야\"",
+"rule": "n25_quote_only"
+},
+{
+"title": "美주식 밤낮없이 산다… 서학개미 거래대금 31%↑",
+"rule": "n24_foreign_lead"
+},
+{
 "title": "중앙지법 단독·부장판사들 \"曺 탄핵 반대\"",
 "rule": "n25_quote_only"
 },
@@ -3110,14 +3118,6 @@
 {
 "title": "내년 스마트농업 기술 보급에 79억 투입…올해보다 42.7%↑",
 "rule": "n25_tech_product"
-},
-{
-"title": "배터리 셧다운 \"최악의 충격\"… 사이버 공격이 반도체 향한다면?",
-"rule": "n25_quote_only"
-},
-{
-"title": "한화 K-DEX서 '초연결 통합 방산 솔루션' 선보인다",
-"rule": "always"
 },
 {
 "title": "[내일날씨]화요일 전국 흐리고 비…강원 산지 최대 80㎜",
@@ -3888,6 +3888,10 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "[美특징주]앤스로픽, 7%대 하락…아모데이 CEO \"글로벌 AI 개발 중단, 中 포함해야\"",
+"rule": "n26_stance_demand"
+},
+{
 "title": "행안 장관, 경북 영덕 저수지 범람 우려에 “주민 신속히 대피시켜야”",
 "rule": "n25_quote_only"
 },
@@ -4136,15 +4140,15 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "[사진] 손지해 치어리더, 승리 얼쑤",
+"rule": "n25_cheer_gravure"
+},
+{
 "title": "[사진] 손지해 치어리더, 파이팅 넘치는 응원",
 "rule": "n25_cheer_gravure"
 },
 {
 "title": "[사진] 손지해 치어리더, 쭉 뻗은 매력",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 손지해 치어리더, 승리 얼쑤",
 "rule": "n25_cheer_gravure"
 },
 {
