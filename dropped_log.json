@@ -632,16 +632,20 @@
 "rule": "followup"
 },
 {
+"title": "한준호 청문회 15시간만에 종료…야당 사퇴 요구도",
+"rule": "followup"
+},
+{
+"title": "10명 중 1명이 영어 1등급…국어·수학이 대입 당락 가른다",
+"rule": "n25_stat_ratio"
+},
+{
 "title": "이 대통령, 美 G20 참석 차 13~19일 순방",
 "rule": "n24_foreign_lead"
 },
 {
 "title": "이 대통령 \"피스메이커 '정교한 준비'…바둑은 '즉흥'\"",
 "rule": "n25_quote_only"
-},
-{
-"title": "미국 사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입",
-"rule": "n24_foreign_lead"
 },
 {
 "title": "[포인트뉴스] 10명 중 1명이 영어 1등급…국어·수학이 대입 당락 가른다 外",
@@ -1220,24 +1224,24 @@
 "rule": "n25_quote_only"
 },
 {
-"title": "역대급 실적에도 삼성전자 주가가 맥 못추는 이유는?",
-"rule": "n24_why_question"
+"title": "야시장서 제값 다 주고 살 순 없죠… ‘better price’로 흥정하는 법",
+"rule": "n26_life_story"
 },
 {
-"title": "미국이 0에서 1 만들 때, 중국은 1을 100으로 키운다",
-"rule": "n24_foreign_lead"
+"title": "역대급 실적에도 삼성전자 주가가 맥 못추는 이유는?",
+"rule": "n24_why_question"
 },
 {
 "title": "이번주 시사용어 맞혀보세요… 영어로 푸는 크로스워드",
 "rule": "n24_invite_promo"
 },
 {
-"title": "야시장서 제값 다 주고 살 순 없죠… ‘better price’로 흥정하는 법",
-"rule": "n26_life_story"
-},
-{
 "title": "[굿모닝 멤버십] 엔비디아 없으면 끝?… 칩 열세에도 중국 AI가 자신만만한 이유",
 "rule": "n24_why_question"
+},
+{
+"title": "미국이 0에서 1 만들 때, 중국은 1을 100으로 키운다",
+"rule": "n24_foreign_lead"
 },
 {
 "title": "에이티즈 산,’미소+볼콕+윙크 모두 완벽해’ [O! STAR 숏폼]",
@@ -1280,11 +1284,11 @@
 "rule": "n24_foreign_lead"
 },
 {
-"title": "조희대 2000자 반박문… “계엄사 요청 일체 응하지 말라 지시했다”",
+"title": "野 “밟고 지나가라” 농성… 국회 일정 전면 보이콧",
 "rule": "n25_quote_only"
 },
 {
-"title": "野 “밟고 지나가라” 농성… 국회 일정 전면 보이콧",
+"title": "조희대 2000자 반박문… “계엄사 요청 일체 응하지 말라 지시했다”",
 "rule": "n25_quote_only"
 },
 {
@@ -1292,12 +1296,12 @@
 "rule": "n25_quote_only"
 },
 {
-"title": "[오늘의 날씨] 2026년 12월 11일",
-"rule": "nonevent3"
-},
-{
 "title": "NYT “李대통령의 사법부 개편 시도 극단에 달했다”",
 "rule": "n25_quote_only"
+},
+{
+"title": "[오늘의 날씨] 2026년 12월 11일",
+"rule": "nonevent3"
 },
 {
 "title": "유엔보고관이 탄핵 소추 근거 묻자… 駐제네바 대표부 “국회에 직접 물어보라”",
@@ -1336,12 +1340,12 @@
 "rule": "n26_stance_demand"
 },
 {
-"title": "포근한 날씨 탓에… 올겨울 축제 울상",
-"rule": "n24_show_event"
-},
-{
 "title": "“창업허브센터, 복합 주거 공간… 청년 친화 도시 만들 것”",
 "rule": "n25_quote_only"
+},
+{
+"title": "포근한 날씨 탓에… 올겨울 축제 울상",
+"rule": "n24_show_event"
 },
 {
 "title": "“동생 갖고 싶어요” 첫째 한마디가 여섯 식구 만들었죠",
@@ -3312,10 +3316,6 @@
 "rule": "celeb"
 },
 {
-"title": "'8년 80억 잭팟' 키움 하영민, 이번엔 3년 열애 끝 결혼 겹경사 \"아내 덕분에 야구 더 잘했다\"",
-"rule": "n25_quote_only"
-},
-{
 "title": "\"매일 먹을 땐 좋았는데\" DNA부터 팍 늙는다…1769명 혈액으로 확인한 '충격'",
 "rule": "n25_quote_only"
 },
@@ -3936,6 +3936,10 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "\"입사 6개월 딱 채우자마자 육아휴직\"…하루 3~4시간 자며 버틴 카페 사장의 눈물 [어떻게 생각하세요]",
+"rule": "n25_quote_only"
+},
+{
 "title": "매출 40% 줄어든 JDC면세점… 공공노련 6만 조합원 겨냥",
 "rule": "n25_realestate"
 },
@@ -4400,23 +4404,15 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "[사진] 김가원 치어리더, 코트 빛내는 미모",
+"rule": "n25_cheer_gravure"
+},
+{
 "title": "[사진] 김가원 치어리더, 상큼 매력 뽐내며",
 "rule": "n25_cheer_gravure"
 },
 {
 "title": "[사진] 김가원 치어리더, 긴 머리 휘날리며",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 김가원 치어리더, 코트 빛내는 미모",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 김가영 치어리더, 미소 머금고 신나게",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진] 김가원 치어리더, 빛나는 응원",
 "rule": "n25_cheer_gravure"
 },
 {
@@ -4432,7 +4428,11 @@
 "rule": "n25_cheer_gravure"
 },
 {
-"title": "[사진] 김가원 치어리더, 매력가득 빛나게",
+"title": "[사진] 김가원 치어리더, 빛나는 응원",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김가영 치어리더, 미소 머금고 신나게",
 "rule": "n25_cheer_gravure"
 },
 {
@@ -4440,11 +4440,15 @@
 "rule": "n24_fiction_buzz"
 },
 {
-"title": "[사진] 김가원 치어리더, 상큼 발랄한 무대",
+"title": "[사진] 김가원 치어리더, 매력가득 빛나게",
 "rule": "n25_cheer_gravure"
 },
 {
 "title": "[사진] 김가영 치어리더, 매력 가득 빛나게",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진] 김가원 치어리더, 상큼 발랄한 무대",
 "rule": "n25_cheer_gravure"
 },
 {
@@ -4528,11 +4532,11 @@
 "rule": "v2_v4_emotion"
 },
 {
-"title": "윤문식, 집만 18채 있었다..\"재혼 전 자녀들에게 6채씩 증여\" [핫피플]",
+"title": "‘신인 맞아?’ 2경기 연속 두 자릿수 득점, 에너자이저 이주영 “신인왕 끝까지 도전하겠다!”",
 "rule": "n25_quote_only"
 },
 {
-"title": "‘신인 맞아?’ 2경기 연속 두 자릿수 득점, 에너자이저 이주영 “신인왕 끝까지 도전하겠다!”",
+"title": "윤문식, 집만 18채 있었다..\"재혼 전 자녀들에게 6채씩 증여\" [핫피플]",
 "rule": "n25_quote_only"
 },
 {
@@ -4812,6 +4816,26 @@
 "rule": "n25_discuss_plan"
 },
 {
+"title": "ADGT, 아부다비 사업 확장 및 제조 계획 통해 UAE 소유 결제 기술 강화",
+"rule": "policymark"
+},
+{
+"title": "아트프라이스 바이 아트마켓닷컴, 미술사 24세기를 키워드 없이 탐색해 주는 독자 AI Artprice Visual Search 출시",
+"rule": "policymark"
+},
+{
+"title": "ADFW의 핀테크 아부다비, 금융 혁신의 차세대 지평 모색",
+"rule": "followup"
+},
+{
+"title": "하도급대금 지급기한 단축에 학계·산업계 우려…\"거래구조 고려해야\"",
+"rule": "n26_stance_demand"
+},
+{
+"title": "\"주 30시간 근무\"...SGA솔루션즈, ‘가족친화기업’ 인증",
+"rule": "n25_quote_only"
+},
+{
 "title": "캐나다, 국가 주도 기후 행동 가속화 위해 600만 캐나다달러 지원 발표",
 "rule": "n24_foreign_lead"
 },
@@ -4845,42 +4869,6 @@
 },
 {
 "title": "국가안보실 \"국가주요기반시설 디지털 자산 전부 파악\"",
-"rule": "n25_quote_only"
-},
-{
-"title": "\"배달 수수료 15% 상한제 도입 신중해야\"",
-"rule": "n26_stance_demand"
-},
-{
-"title": "정부, 공공 클라우드 수요 늘린다…민간 투자 촉진",
-"rule": "n25_discuss_plan"
-},
-{
-"title": "화웨이 저우하오제, 중국-아프리카 에너지 협력의 새로운 기회 모색",
-"rule": "followup"
-},
-{
-"title": "Xinhua Silk Road: 산둥성 린이시, 한국에서 무역 및 투자 협력 추진",
-"rule": "followup"
-},
-{
-"title": "배터리산업협회 \"직원 20여명 비위 연루\"…조직 쇄신 추진",
-"rule": "n25_quote_only"
-},
-{
-"title": "\"수능만점 AI도 입사하면 신입사원\"…MS가 제시한 '일잘러 AI' 활용법",
-"rule": "n25_quote_only"
-},
-{
-"title": "K-DEX 국방AX 세미나서도 AI 안경쓰고 강연 화제",
-"rule": "n24_show_event"
-},
-{
-"title": "챗GPT 이어 메타까지…CJ온스타일, AI 쇼핑 주도권 잡는다",
-"rule": "n25_discuss_plan"
-},
-{
-"title": "\"IP 혼자서 다 할 수 없다\"…K콘텐츠 업계, 협업 생태계 강조",
 "rule": "n25_quote_only"
 },
 {
