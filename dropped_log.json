@@ -1968,6 +1968,18 @@
 "rule": "policymark"
 },
 {
+"title": "공대 상위권, AI·반도체가 대세…입결 상위 학과 64% 차지",
+"rule": "followup"
+},
+{
+"title": "“주주님은 금리 0.25%P 우대”…롯데는 하고 금융지주는 망설이는 이유 [뉴스 분석]",
+"rule": "n28_series"
+},
+{
+"title": "서울 집값 상승폭 4개월째 둔화…강남3구 떨어졌다",
+"rule": "n25_realestate"
+},
+{
 "title": "[마감시황]코스닥, 740.52로 0.86% 반등 마감…외국인 팔자에도 로봇주 강세",
 "rule": "always"
 },
@@ -4308,6 +4320,14 @@
 "rule": "celeb"
 },
 {
+"title": "성해은, 유럽이 퍼스널컬러..‘청순 미모’에 화보 같은 자태",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "제이블랙♥마리, 집까지 팔아 댄스 학원 오픈 “5개월 만에 수강생 300명”",
+"rule": "n25_quote_only"
+},
+{
 "title": "'애둘맘' 양미라, 나이 안 믿기는 모델 아우라…늘씬 각선미 돋보인 수영복 자태",
 "rule": "n25_cheer_gravure"
 },
@@ -4348,6 +4368,14 @@
 "rule": "n25_quote_only"
 },
 {
+"title": "[사진]박기량 치어리더, 미소 머금고",
+"rule": "n25_cheer_gravure"
+},
+{
+"title": "[사진]박기량 치어리더, 머리 휘날리며",
+"rule": "n25_cheer_gravure"
+},
+{
 "title": "[사진]박기량 치어리더, 각선미",
 "rule": "n25_cheer_gravure"
 },
@@ -4357,14 +4385,6 @@
 },
 {
 "title": "[사진]박기량 치어리더, '체포하겠어'",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진]박기량 치어리더, 미소 머금고",
-"rule": "n25_cheer_gravure"
-},
-{
-"title": "[사진]박기량 치어리더, 머리 휘날리며",
 "rule": "n25_cheer_gravure"
 },
 {
