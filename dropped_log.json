@@ -696,6 +696,10 @@
 "rule": "policymark"
 },
 {
+"title": "박민 뽑았는데 LG 또 내야수 지명? 결정 임박, 26번째 선수 누구인가",
+"rule": "soft2"
+},
+{
 "title": "‘독선과 선민의식’ 운동권 정치, 사면초가에 몰렸다",
 "rule": "n24_crowd_commerce"
 },
@@ -948,12 +952,12 @@
 "rule": "n25_quote_only"
 },
 {
-"title": "주말 덮친 북극 한파",
-"rule": "v2_v5_too_short"
-},
-{
 "title": "“1분 숏폼에 375만원, 인플루언서 모십니다”",
 "rule": "n25_cheer_gravure"
+},
+{
+"title": "주말 덮친 북극 한파",
+"rule": "v2_v5_too_short"
 },
 {
 "title": "“메리 크리스마스… 얘들아 풀 먹어”",
